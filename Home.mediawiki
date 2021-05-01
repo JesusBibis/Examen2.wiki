@@ -37,17 +37,17 @@ Desarrollar un programa en Raspberry que permita realizar la siguiente tarea:
 
 Hardware
 
-1-Raspberry
+a.Raspberry
 
-2-24LC256 memoria
+b.24LC256 memoria
 
-3-Oled
+c.Oled
 
 Software
 
-1-Python
+a.Python
 
-2-Geany(Editor de texto)
+b.Geany(Editor de texto)
 
 Código
 import smbus
