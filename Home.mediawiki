@@ -35,6 +35,16 @@ Desarrollar un programa en Raspberry que permita realizar la siguiente tarea:
 
 5. Finaliza el programa
 
+Hardware
+
+Raspberry
+24LC256 memoria
+Oled
+
+Software
+Python
+Geany(Editor de texto)
+
 Código
 import smbus
 import time
