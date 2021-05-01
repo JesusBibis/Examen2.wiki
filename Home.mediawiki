@@ -233,6 +233,7 @@ time.sleep(.1)
 
 Enlace al video
 
+https://drive.google.com/file/d/1XNjkcjEfCZH7Fbma-zgsP-d--4xdbywB/view?usp=sharing
 
 Conclusión
 El protocolo I2C es un medio para establecer una conexión y comunicación entre diversos positivos, necesita de conexión de  Voltaje y Tierra para establecer los rangos para determinar altos y bajos en la comunicación, SDA  es el canal por donde se transmitirá la información de los mensajes y finalmente SCL es el reloj que establecerá la correcta entronización entre maestro y esclavo para la transmisión de mensajes. Gracias a estos protocolos pudimos  establecer comunicación entre la memoria eeprom, la pantalla OLED y la raspberry. Para establecer el proceso nos ayudamos con las librerías de python que nos facilitaron por medio de sus funciones crear este proyecto.
