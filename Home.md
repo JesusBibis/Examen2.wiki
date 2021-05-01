@@ -10,6 +10,9 @@ Practico
 Raymundo Ortiz Salazar A01731327
 Jesús Flores Bibiano A01327143
 Juvenal Rafael Mercado Cano A01730700
+
+Introducción
+En este examen vamos a trabajar con la comunicación I2C, para lograr esto estaremos desarrollando el uso de comando que funcionen tanto como para mandar información como para recibir esta misma desde los demás dispositivos conectados. A su vez vamos a presentar nuestros resultados a través de una oled que muestre el proceso que se tuvo que realizar para llegar a su conclusión. 
  
 Actividad 
 Desarrollar un programa en Raspberry que permita realizar la siguiente tarea:
@@ -31,5 +34,7 @@ Desarrollar un programa en Raspberry que permita realizar la siguiente tarea:
 4. Se toma el resultado de la suma de las localidades pares y se suman los valores recién agregados a las localidades 21 a 24. Se imprime el resultado en la pantalla OLED
 
 5. Finaliza el programa
+
+Código
 
 
