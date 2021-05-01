@@ -38,11 +38,15 @@ Desarrollar un programa en Raspberry que permita realizar la siguiente tarea:
 Hardware
 
 1-Raspberry
+
 2-24LC256 memoria
+
 3-Oled
 
 Software
+
 1-Python
+
 2-Geany(Editor de texto)
 
 Código
